@@ -26,5 +26,3 @@ https://github.com/maxeouw/DEV-2/blob/6a24a2d1e8d6d7d44021bea157982c2389171dd2/T
 
 ### Vidéo du fonctionnement
 https://youtu.be/NnTPhHBm-JQ
-
- 
