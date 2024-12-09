@@ -15,9 +15,16 @@ Un code de test à été réalisé montrant le fonctionnament des différentes m
 https://github.com/maxeouw/DEV-2/blob/5b71537aaa14c2e8d802e8db08a165d11150f9ef/main.py#L1C1-L50C11
 
 ### Vidéo explicative
+https://youtu.be/Xj82XScE82I
 
 ## Tests unitaires pour la classe fraction
 
 Une série de tests unitaires ont été écris afin de couvrir d'éventuelles erreurs du code, voici ce code et son fonctionnement (cfr vidéo) ainsi qu'un tableau montrant les valeurs de tests identifiées pour chaque méthodes.
+
+### Code des tests unitaires
+https://github.com/maxeouw/DEV-2/blob/6a24a2d1e8d6d7d44021bea157982c2389171dd2/TestFractions.py#L1C1-L93C20
+
+### Vidéo du fonctionnement
+https://youtu.be/NnTPhHBm-JQ
 
  
