@@ -12,7 +12,7 @@ https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/T
 Un code de test à été réalisé montrant le fonctionnament des différentes méthodes de la classe fonction, voici ce code ainsi qu'une vidéo démontrant son fonctionement.
 
 ### Code de test
-https://github.com/maxeouw/DEV-2/blob/5b71537aaa14c2e8d802e8db08a165d11150f9ef/main.py#L1C1-L50C11
+https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/TestFractions.py#L1C1-L144C20
 
 ### Vidéo explicative
 https://youtu.be/Xj82XScE82I
