@@ -24,8 +24,8 @@ Une série de tests unitaires ont été écris afin de couvrir d'éventuelles er
 ### Code des tests unitaires
 https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/TestFractions.py#L1C1-L144C20
 
-### Vidéo du fonctionnement
+### Vidéo du fonctionnement des tests et analyse du code coverage
+https://youtu.be/B3fXauAZtbo
 
 ### Tableau des résultats des tests
-[tests_fraction.xlsx](https://github.com/user-attachments/files/18081705/tests_fraction.xlsx)
 
