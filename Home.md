@@ -15,6 +15,7 @@ Un code de test à été réalisé montrant le fonctionnament des différentes m
 https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/main.py#L1C1-L50C11
 
 ### Vidéo explicative
+https://youtu.be/Xj82XScE82I
 
 ## Tests unitaires pour la classe fraction
 
