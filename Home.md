@@ -27,7 +27,9 @@ https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/T
 ### Vidéo du fonctionnement des tests et analyse du code coverage
 https://youtu.be/B3fXauAZtbo
 
+(Changements depuis la dérniére soumission)
 
+![Capture d'écran 2024-12-19 115615](https://github.com/user-attachments/assets/dc30160f-5d30-4b9c-aa3b-dfda7aec34ca)
 
 ### Tableau des résultats des tests
 [Tests_Fractions.xlsx](https://github.com/maxeouw/DEV-2/blob/main/Tests_Fractions.xlsx)
