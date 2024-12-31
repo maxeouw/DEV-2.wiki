@@ -22,7 +22,7 @@ https://youtu.be/Xj82XScE82I
 Une série de tests unitaires ont été écrits afin de couvrir d'éventuelles erreurs du code, voici ce code et son fonctionnement (cfr vidéo) ainsi qu'un tableau montrant les valeurs de tests identifiées pour chaque méthodes. Depuis la dernière soumission, un certain nombre de cas de tests ont été rajouté pour chaque fonction de test et le calcul du code coverage à été effectué (cfr vidéo ci-dessous).
 
 ### Code des tests unitaires
-https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/TestFractions.py#L1C1-L144C20
+https://github.com/maxeouw/DEV-2/blob/6a2990901dd1266365e538ae4e9baec908490e44/TestFractions.py#L1C1-L173C20
 
 ### Vidéo du fonctionnement des tests et analyse du code coverage
 https://youtu.be/B3fXauAZtbo
