@@ -5,7 +5,7 @@
 Vous trouverez ci-joint la classe Fraction qui contient différentes méthodes permettant d'effectuer des operations arithmétiques sur celles-ci, ainsi que de vérifier leur propriétés et de pouvoir les comparer. Pour chaque méthode de la classe, des spécifications ont été ajoutées et le principe de programmation défensive à été utilisé. Depuis la derniére soumission, les préconditions ont été relâchées, l'encapsulation à été améliorée en changeant les variables en private et les exceptions ont été documentés dans les spécifications. 
 
 ### Classe fraction
-https://github.com/maxeouw/DEV-2/blob/806afe9eb49c7b758329dbe4d10e0aab96a83477/TP7.py#L1C1-L186C30
+https://github.com/maxeouw/DEV-2/blob/6a2990901dd1266365e538ae4e9baec908490e44/TP7.py#L1C1-L186C30
 
 ## Code de Test (main) de la classe Fraction
 
