@@ -34,3 +34,5 @@ https://youtu.be/B3fXauAZtbo
 ### Tableau des résultats des tests
 [Tests_Fractions.xlsx](https://github.com/maxeouw/DEV-2/blob/main/Tests_Fractions.xlsx)
 
+Le code est couvert 
+
