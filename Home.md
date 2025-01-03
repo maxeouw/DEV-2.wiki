@@ -34,5 +34,7 @@ https://youtu.be/B3fXauAZtbo
 ### Tableau des résultats des tests
 [Tests_Fractions.xlsx](https://github.com/maxeouw/DEV-2/blob/main/Tests_Fractions.xlsx)
 
-Le code est couvert 
+Le code est couvert à 98 %. Les lignes 136 et 184 du fichier TP7.py, qui contient la classe Fraction, n'ont pas été couvertes par les tests unitaires. Ces lignes concernent la gestion des erreurs lorsque le second opérande n'est pas une fraction. Je n'ai pas réussi à implémenter de cas de test pour ces deux lignes.
+
+
 
