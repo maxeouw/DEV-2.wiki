@@ -25,7 +25,7 @@ Une série de tests unitaires ont été écrits afin de couvrir d'éventuelles e
 https://github.com/maxeouw/DEV-2/blob/6a2990901dd1266365e538ae4e9baec908490e44/TestFractions.py#L1C1-L173C20
 
 ### Vidéo du fonctionnement des tests et analyse du code coverage
-https://youtu.be/B3fXauAZtbo
+https://youtu.be/9UXmEDtRcz8
 
 (Changements depuis la dérniére soumission)
 
